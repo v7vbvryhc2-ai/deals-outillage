@@ -1,41 +1,5 @@
 [
   {
-    "id": "PincecoupanteKnipe2367",
-    "title": "Pince coupante Knipex de côté chromée isolées par gaines, 70 06 160",
-    "price": "23,67€",
-    "old_price": "29.59€",
-    "pct": 20,
-    "merch": "Amazon",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/knipex-pince-coupante-de-cote-chromee-isolees-par-gaines-70-06-160-3406190",
-    "image": "https://static-pepper.dealabs.com/threads/raw/ljuEq/3406190_1/re/150x150/qt/55/3406190_1.jpg",
-    "date": "03/09/2026 18:28"
-  },
-  {
-    "id": "CoffretBoschProfes2399",
-    "title": "Coffret Bosch Professional 18V - Avec Perceuse-visseuse combinée & Visseuse à chocs 2 x 4.0Ah & Char",
-    "price": "239,95€",
-    "old_price": "342.79€",
-    "pct": 30,
-    "merch": "iBOOD",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/coffret-bosch-professional-18v-avec-perceuse-visseuse-combinee-visseuse-a-chocs-2-x-40ah-chargeur-3406230",
-    "image": "https://static-pepper.dealabs.com/threads/raw/FzxpK/3406230_1/re/150x150/qt/55/3406230_1.jpg",
-    "date": "03/09/2026 21:37"
-  },
-  {
-    "id": "SéparateurdePoussi6495",
-    "title": "Séparateur de Poussière avec Réservoir Dewalt DXVCS003 - 38 L",
-    "price": "64,95€",
-    "old_price": "92.79€",
-    "pct": 30,
-    "merch": "iBOOD",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/separateur-de-poussiere-avec-reservoir-dewalt-dxvcs003-38-l-3406312",
-    "image": "https://static-pepper.dealabs.com/threads/raw/MNBbL/3406312_1/re/150x150/qt/55/3406312_1.jpg",
-    "date": "03/09/2026 23:54"
-  },
-  {
     "id": "MinipelleTerracs16696",
     "title": "Mini pelle Terra cs10 + godet curage & creusage offert",
     "price": "6 696€",
@@ -3598,5 +3562,41 @@
     "link": "https://www.dealabs.com/bons-plans/grignoteuse-a-tole-filaire-parkside-pmk-550-d2-550w-alu-25mm-acier-16mm-matrice-orientable-90-rayon-45mm-3474367",
     "image": "https://static-pepper.dealabs.com/threads/raw/vyPiq/3474367_1/re/150x150/qt/55/3474367_1.jpg",
     "date": "29/11/2026 17:37"
+  },
+  {
+    "id": "PackMarteauPerfora3899",
+    "title": "Pack Marteau Perforateur Sans Fil Brushless Parkside Performance 12V PBHA 12 B1 (1.1J, SDS-Plus) + B",
+    "price": "38,99€",
+    "old_price": "63.98€",
+    "pct": 39,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/pack-marteau-perforateur-sans-fil-brushless-parkside-performance-12v-pbha-12-b1-11j-sds-plus-batterie-25ah-chargeur-6a-3474886",
+    "image": "https://static-pepper.dealabs.com/threads/raw/PX350/3474886_1/re/150x150/qt/55/3474886_1.jpg",
+    "date": "29/11/2026 23:55"
+  },
+  {
+    "id": "PackPerceuseVisseu3399",
+    "title": "Pack Perceuse-Visseuse à Percussion Sans Fil Brushless Parkside Performance 12V PSBSAP 12 A1 (45Nm) ",
+    "price": "33,99€",
+    "old_price": "56.98€",
+    "pct": 40,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/pack-perceuse-visseuse-a-percussion-sans-fil-brushless-parkside-performance-12v-psbsap-12-a1-45nm-batterie-25ah-chargeur-6a-3474883",
+    "image": "https://static-pepper.dealabs.com/threads/raw/58y5h/3474883_1/re/150x150/qt/55/3474883_1.jpg",
+    "date": "29/11/2026 23:55"
+  },
+  {
+    "id": "PackPerforateurBur6899",
+    "title": "Pack Perforateur-Burineur Sans Fil Brushless Parkside Performance PPAKH 20-Li A1 (1.9J, SDS-Plus) + ",
+    "price": "68,99€",
+    "old_price": "129.97€",
+    "pct": 46,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/pack-perforateur-burineur-sans-fil-brushless-parkside-performance-ppakh-20-li-a1-19j-sds-plus-batterie-smart-4ah-chargeur-3474881",
+    "image": "https://static-pepper.dealabs.com/threads/raw/l3cli/3474881_1/re/150x150/qt/55/3474881_1.jpg",
+    "date": "29/11/2026 23:55"
   }
 ]
