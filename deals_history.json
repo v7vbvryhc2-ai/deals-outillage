@@ -1,17 +1,5 @@
 [
   {
-    "id": "Élagueusesurperche3999",
-    "title": "Élagueuse sur perche sans fil Parkside PAHE 20-Li E6 - 20V, Guide 8\", Hauteur 2.7m, avec Accessoires",
-    "price": "39,99€",
-    "old_price": "49.99€",
-    "pct": 20,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/elagueuse-sur-perche-sans-fil-parkside-pahe-20-li-e6-20v-guide-8-hauteur-27m-accessoires-sans-batterie-3405803",
-    "image": "https://static-pepper.dealabs.com/threads/raw/9Wy2g/3405803_1/re/150x150/qt/55/3405803_1.jpg",
-    "date": "03/09/2026 09:35"
-  },
-  {
     "id": "PincecoupanteKnipe2367",
     "title": "Pince coupante Knipex de côté chromée isolées par gaines, 70 06 160",
     "price": "23,67€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/lames-scie-oscillante-universelle-joejoni-27-pieces-via-coupon-vendeur-tiers-3472875",
     "image": "https://static-pepper.dealabs.com/threads/raw/PkIJA/3472875_1/re/150x150/qt/55/3472875_1.jpg",
     "date": "28/11/2026 01:51"
+  },
+  {
+    "id": "GrignoteuseàTôleF2388",
+    "title": "Grignoteuse à Tôle Filaire PARKSIDE PMK 550 D2 - 550W, Alu 2.5mm / Acier 1.6mm, Matrice Orientable 9",
+    "price": "23,88€",
+    "old_price": "39.80€",
+    "pct": 40,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/grignoteuse-a-tole-filaire-parkside-pmk-550-d2-550w-alu-25mm-acier-16mm-matrice-orientable-90-rayon-45mm-3474367",
+    "image": "https://static-pepper.dealabs.com/threads/raw/vyPiq/3474367_1/re/150x150/qt/55/3474367_1.jpg",
+    "date": "29/11/2026 17:37"
   }
 ]
