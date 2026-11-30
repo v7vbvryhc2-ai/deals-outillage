@@ -1,29 +1,5 @@
 [
   {
-    "id": "PerceuseVisseuse9995",
-    "title": "Perceuse Visseuse & Visseuse à Chocs Hikoki 18V - avec 2 Batteries 1,5 Ah, Chargeur & Coffret",
-    "price": "99,95€",
-    "old_price": "142.79€",
-    "pct": 30,
-    "merch": "iBOOD",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/hikoki-18v-perceuse-visseuse-visseuse-a-chocs-3407044",
-    "image": "https://static-pepper.dealabs.com/threads/raw/cvdea/3407044_1/re/150x150/qt/55/3407044_1.jpg",
-    "date": "05/09/2026 08:55"
-  },
-  {
-    "id": "LamesScieOscillant1760",
-    "title": "Lames Scie Oscillante Universelle Joejoni - 27 pièces (Via Coupon - Vendeur tiers)",
-    "price": "17,60€",
-    "old_price": "88.00€",
-    "pct": 80,
-    "merch": "Amazon",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/lames-scie-oscillante-universelle-joejoni-27-pieces-via-coupon-vendeur-tiers-3407420",
-    "image": "https://static-pepper.dealabs.com/threads/raw/kS9p5/3407420_1/re/150x150/qt/55/3407420_1.jpg",
-    "date": "06/09/2026 09:16"
-  },
-  {
     "id": "Lotdedeuxtréteaux8495",
     "title": "Lot de deux tréteaux sawhorse ToughBuilt C550 - scie-tréteaux",
     "price": "84,95€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/ensemble-mobilier-datelier-6-elements-scheppach-2-servantes-armoire-etabli-armoire-suspendue-panneau-porte-outils-3475024",
     "image": "https://static-pepper.dealabs.com/threads/raw/a0M1d/3475024_1/re/150x150/qt/55/3475024_1.jpg",
     "date": "30/11/2026 07:52"
+  },
+  {
+    "id": "Packperceusevisseu1399",
+    "title": "Pack perceuse visseuse a percussion Metabo 18V Batteries 4,0 Ah & 2,0 Ah, Chargeur, Coffret et Acces",
+    "price": "139,95€",
+    "old_price": "199.93€",
+    "pct": 30,
+    "merch": "iBOOD",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/pack-perceuse-visseuse-a-percussion-metabo-18v-batteries-40-ah-20-ah-chargeur-coffret-et-accessoires-3475651",
+    "image": "https://static-pepper.dealabs.com/threads/raw/MHvlN/3475651_1/re/150x150/qt/55/3475651_1.jpg",
+    "date": "30/11/2026 21:07"
+  },
+  {
+    "id": "TronçonneuseThermiq69",
+    "title": "Tronçonneuse Thermique Parkside PBKS 53 C4 - 53cm³, 2 kW / 2.71ch, Coupe 44cm, Chaîne 22.1 m/s, Anti",
+    "price": "69€",
+    "old_price": "98.57€",
+    "pct": 30,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/tronconneuse-thermique-parkside-pbks-53-c4-53cm3-2-kw-271-ch-coupe-44cm-chaine-221-ms-anti-vibrations-frein-chaine-3475124",
+    "image": "https://static-pepper.dealabs.com/threads/raw/DLTLI/3475124_1/re/150x150/qt/55/3475124_1.jpg",
+    "date": "30/11/2026 21:07"
   }
 ]
