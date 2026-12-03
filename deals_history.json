@@ -1,29 +1,5 @@
 [
   {
-    "id": "rotopino_meuleusedangleyat_8500",
-    "title": "Meuleuse d'angle Yato YT-821017",
-    "price": "85.00€",
-    "old_price": "110.49€",
-    "pct": 23,
-    "merch": "Rotopino",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/meuleuse-d-angle-yato-yt-821017,144631",
-    "image": "https://www.rotopino.fr/photo/product/yato-yt-821017-2-144631-f-sk7-w280-h280.png",
-    "date": "07/09/2026 18:12"
-  },
-  {
-    "id": "rotopino_ponceusevibranteya_13900",
-    "title": "Ponceuse vibrante Yato YT-82205",
-    "price": "139.00€",
-    "old_price": "206.00€",
-    "pct": 32,
-    "merch": "Rotopino",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/ponceuse-vibrante-yato-yt-82205,144923",
-    "image": "https://www.rotopino.fr/photo/product/yato-yt-82205-2-144923-f-sk7-w280-h280.png",
-    "date": "07/09/2026 18:12"
-  },
-  {
     "id": "rotopino_scieporothermyato_19900",
     "title": "Scie Porotherm Yato YT-82284",
     "price": "199.00€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/wera-tournevis-porte-embout-14-3476526",
     "image": "https://static-pepper.dealabs.com/threads/raw/et6df/3476526_1/re/150x150/qt/55/3476526_1.jpg",
     "date": "02/12/2026 08:41"
+  },
+  {
+    "id": "MarteauPerforateur3999",
+    "title": "Marteau-Perforateur sans fil 20V Parkside Performance PKHAP 2034-Li B1 - 3J, vendu sans batterie, ni",
+    "price": "39,99€",
+    "old_price": "49.99€",
+    "pct": 20,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/perforateur-burineur-sans-fil-20v-parkside-performance-pkhap-2034-li-b1-brushless-3j-sds-plus-4-en-1-mallette-via-coupon-3477562",
+    "image": "https://static-pepper.dealabs.com/threads/raw/YmLPi/3477562_1/re/150x150/qt/55/3477562_1.jpg",
+    "date": "03/12/2026 11:13"
+  },
+  {
+    "id": "Ensemblede8prises1495",
+    "title": "Ensemble de 8 prises télécommandées pour usage extérieur Smartwares SH4-99654",
+    "price": "14,95€",
+    "old_price": "21.36€",
+    "pct": 30,
+    "merch": "iBOOD",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/ensemble-de-8-prises-telecommandees-pour-usage-exterieur-smartwares-sh4-99654-3477102",
+    "image": "https://static-pepper.dealabs.com/threads/raw/yBCp5/3477102_1/re/150x150/qt/55/3477102_1.jpg",
+    "date": "03/12/2026 11:13"
   }
 ]
