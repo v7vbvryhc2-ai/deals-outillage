@@ -1,29 +1,5 @@
 [
   {
-    "id": "PlanteAréca12012999",
-    "title": "Plante Aréca - 120/130cm",
-    "price": "29,99€",
-    "old_price": "74.97€",
-    "pct": 60,
-    "merch": "Truffaut",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/plante-areca-h120130cm-3410199",
-    "image": "https://static-pepper.dealabs.com/threads/raw/ZGCJ7/3410199_1/re/150x150/qt/55/3410199_1.jpg",
-    "date": "10/09/2026 18:16"
-  },
-  {
-    "id": "PantalondeTravail1499",
-    "title": "Pantalon de Travail Parkside Performance - Renforts Cordura, Déperlant, Zip YKK, Gris ou Noir, Taill",
-    "price": "14,99€",
-    "old_price": "19.99€",
-    "pct": 25,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/pantalon-de-travail-homme-parkside-performance-renforts-cordura-deperlant-zip-ykk-tailles-40-a-50-2-coloirs-3410554",
-    "image": "https://static-pepper.dealabs.com/threads/raw/TajCn/3410554_1/re/150x150/qt/55/3410554_1.jpg",
-    "date": "11/09/2026 09:29"
-  },
-  {
     "id": "CléàCliquetsansf2999",
     "title": "Clé à Cliquet sans fil 12V Parkside PAR 12 B1 - 54 Nm, Kit Complet avec Batterie 2 Ah, Chargeur & Ma",
     "price": "29,99€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.rotopino.fr/niveau-laser-croix-12-18v-faisceau-vert-dewalt-dce088ng18,126610",
     "image": "https://www.rotopino.fr/photo/product/dewalt-dce088ng18-2-126610-f-sk7-w280-h280.png",
     "date": "04/12/2026 16:49"
+  },
+  {
+    "id": "PerceuseVisseusePe3999",
+    "title": "Perceuse-Visseuse Percussion Sans Fil Brushless Parkside Performance 20V PSBSAP 20-Li C3 - Mandrin M",
+    "price": "39,99€",
+    "old_price": "54.78€",
+    "pct": 27,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-percussion-sans-fil-brushless-parkside-performance-20v-psbsap-20-li-c3-mandrin-metal-rohm-extra-60-coffret-3479884",
+    "image": "https://static-pepper.dealabs.com/threads/raw/U66ml/3479884_1/re/150x150/qt/55/3479884_1.jpg",
+    "date": "07/12/2026 07:42"
+  },
+  {
+    "id": "KitConstructionTer155",
+    "title": "Kit Construction Terrasse Bois SPAX 10m² - 767 Pièces, 500 Vis Inox A2 5x60mm, 200 SPAX Air, 60 Pads",
+    "price": "155€",
+    "old_price": "238.46€",
+    "pct": 35,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/kit-construction-terrasse-bois-spax-10m2-767-pieces-500-vis-inox-a2-5x60mm-200-spax-air-60-pads-tape-30m-foret-etage-3479879",
+    "image": "https://static-pepper.dealabs.com/threads/raw/h1vhq/3479879_1/re/150x150/qt/55/3479879_1.jpg",
+    "date": "07/12/2026 07:42"
   }
 ]
