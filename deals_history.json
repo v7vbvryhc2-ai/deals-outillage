@@ -1,29 +1,5 @@
 [
   {
-    "id": "Scieàongletradial2685",
-    "title": "Scie à onglet radiale Bosch Professional GCM254D - 1800W, 254 mm, avec boîte de support, 1 lame de s",
-    "price": "268,53€",
-    "old_price": "391.20€",
-    "pct": 31,
-    "merch": "Sanitino",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/scie-a-onglet-radiale-bosch-professional-gcm254d-1800w-254-mm-avec-boite-de-support-1-lame-de-scie-et-sac-a-poussiere-3412469",
-    "image": "https://static-pepper.dealabs.com/threads/raw/iR5vH/3412469_1/re/150x150/qt/55/3412469_1.jpg",
-    "date": "14/09/2026 13:50"
-  },
-  {
-    "id": "Destockageperceuse1559",
-    "title": "Destockage perceuse-visseuse à percussion Ryobi ONE+ HP 18V (RPD18X1-2C52S) - Brushless, 105 Nm, bat",
-    "price": "155,94€",
-    "old_price": "239.90€",
-    "pct": 34,
-    "merch": "Castorama",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/destockage-perceuse-visseuse-a-percussion-ryobi-one-hp-18v-rpd18x1-2c52s-brushless-105-nm-batteries-5-ah-2-ah-3412366",
-    "image": "https://static-pepper.dealabs.com/threads/raw/TCFbL/3412366_1/re/150x150/qt/55/3412366_1.jpg",
-    "date": "14/09/2026 13:50"
-  },
-  {
     "id": "Tampondeponçageab1495",
     "title": "Tampon de ponçage abrasif 150mm Multihole Universel Bosch",
     "price": "14,95€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/compresseur-dair-succebuy-12-v-avec-reservoir-827-bars-3481450",
     "image": "https://static-pepper.dealabs.com/threads/raw/sr8bG/3481450_1/re/150x150/qt/55/3481450_1.jpg",
     "date": "09/12/2026 05:28"
+  },
+  {
+    "id": "BoulonneuseàChocs2499",
+    "title": "Boulonneuse à Chocs sans fil Brushless Parkside Performance 12V PPDSSA 12 A1 - 300 Nm, en Coffret, v",
+    "price": "24,99€",
+    "old_price": "32.88€",
+    "pct": 24,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/boulonneuse-a-chocs-sans-fil-brushless-parkside-performance-12v-ppdssa-12-a1-300-nm-carre-12-4-douilles-17-23mm-coffret-3482583?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=boulonneuse-a-chocs-sans-fil-brushless-parkside-performance-12v-ppdssa-12-a1-300-nm-carre-12-4-douilles-17-23mm-coffret-3482583",
+    "image": "https://static-pepper.dealabs.com/threads/raw/6ZGCR/3482583_1/re/150x150/qt/55/3482583_1.jpg",
+    "date": "10/12/2026 09:21"
+  },
+  {
+    "id": "Ponceuseexcentrique2499",
+    "title": "Ponceuse excentrique Parkside Performance PAESP 12-Li A2 en Coffret - Sans batterie ni chargeur (Ega",
+    "price": "24,99€",
+    "old_price": "34.71€",
+    "pct": 28,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/ponceuse-excentrique-paesp-12-li-a2-ou-vibrante-passp-12-li-a2-sans-fil-12v-parkside-performance-6-vitesses-780g-coffret-3482420?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=ponceuse-excentrique-paesp-12-li-a2-ou-vibrante-passp-12-li-a2-sans-fil-12v-parkside-performance-6-vitesses-780g-coffret-3482420",
+    "image": "https://static-pepper.dealabs.com/threads/raw/Ids6c/3482420_1/re/150x150/qt/55/3482420_1.jpg",
+    "date": "10/12/2026 09:21"
   }
 ]
