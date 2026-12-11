@@ -1,29 +1,5 @@
 [
   {
-    "id": "LotdeLamesScieOs1760",
-    "title": "Lot de Lames Scie Oscillante (via coupon, vendeur tiers)",
-    "price": "17,60€",
-    "old_price": "88.00€",
-    "pct": 80,
-    "merch": "Amazon",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/27-pcs-lame-scie-oscillante-universelle-pour-fein-ryobi-milwaukee-bosch-dremel-dewalt-rockwell-makita-via-coupon-vendeur-tiers-3412544",
-    "image": "https://static-pepper.dealabs.com/threads/raw/Enb4X/3412544_1/re/150x150/qt/55/3412544_1.jpg",
-    "date": "14/09/2026 19:12"
-  },
-  {
-    "id": "BatterieParksidepe1199",
-    "title": "Batterie Parkside performance - 12V, 2,5Ah",
-    "price": "11,99€",
-    "old_price": "19.99€",
-    "pct": 40,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/batterie-parkside-performance-12v-25ah-3412652",
-    "image": "https://static-pepper.dealabs.com/threads/raw/5xkmG/3412652_1/re/150x150/qt/55/3412652_1.jpg",
-    "date": "14/09/2026 19:12"
-  },
-  {
     "id": "Setperceusevisseus99",
     "title": "Set perceuse-visseuse percussion 20V Parkside Performance PSBSAP 20-Li B3 — Brushless, 2 batteries S",
     "price": "99€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/metabo-12v-accu-multitool-carrosserie-613089850-3482730?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=metabo-12v-accu-multitool-carrosserie-613089850-3482730",
     "image": "https://static-pepper.dealabs.com/threads/raw/ndeCX/3482730_1/re/150x150/qt/55/3482730_1.jpg",
     "date": "11/12/2026 03:12"
+  },
+  {
+    "id": "PerceuseVisseuseà7493",
+    "title": "Perceuse-Visseuse à Percussion Ryobi One+ 18V R18PD2-220S - avec 2 Batteries 2.0 Ah & Chargeur (Via ",
+    "price": "74,93€",
+    "old_price": "104.90€",
+    "pct": 28,
+    "merch": "Castorama",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-a-percussion-ryobi-one-18v-2-batteries-20-ah-1-chargeur-r18pd2-220s-3483497?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=perceuse-visseuse-a-percussion-ryobi-one-18v-2-batteries-20-ah-1-chargeur-r18pd2-220s-3483497",
+    "image": "https://static-pepper.dealabs.com/threads/raw/54GyV/3483497_1/re/150x150/qt/55/3483497_1.jpg",
+    "date": "11/12/2026 20:40"
+  },
+  {
+    "id": "Kit7OutilsÉlectri1148",
+    "title": "Kit 7 Outils Électrique sans fil Dewalt XR 18V - avec 3 Batteries 18V 5,0 Ah, Chargeur & 3 Coffret T",
+    "price": "1 148,99€",
+    "old_price": "2872.47€",
+    "pct": 60,
+    "merch": "Bricomarché",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/kit-7-outils-xr-18v-dewalt-avec-3-batteries-18v-50-ah-chargeur-3-t-stack-dewalt-3483331?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=kit-7-outils-xr-18v-dewalt-avec-3-batteries-18v-50-ah-chargeur-3-t-stack-dewalt-3483331",
+    "image": "https://static-pepper.dealabs.com/threads/raw/leMqg/3483331_1/re/150x150/qt/55/3483331_1.jpg",
+    "date": "11/12/2026 20:40"
   }
 ]
