@@ -1,17 +1,5 @@
 [
   {
-    "id": "Kit2batteries12V2199",
-    "title": "Kit 2 batteries 12 V 2 Ah PAPK 12 A4 + 1 chargeur 2,4 A PLGK 12 A3 Parkside — Gamme X 12 V Team",
-    "price": "21,99€",
-    "old_price": "29.72€",
-    "pct": 26,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/kit-2-batteries-12-v-2-ah-papk-12-a4-1-chargeur-24-a-plgk-12-a3-parkside-gamme-x-12-v-team-3412848",
-    "image": "https://static-pepper.dealabs.com/threads/raw/A8LAe/3412848_1/re/150x150/qt/55/3412848_1.jpg",
-    "date": "15/09/2026 09:57"
-  },
-  {
     "id": "Chargeurdebatterie799",
     "title": "Chargeur de batterie 20 V Parkside PLG 20 C1 — 2,4 A, Câble 2m, Fixation murale",
     "price": "7,99€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/lot-de-2x-hoto-tournevis-sans-fil-36-v-12-embouts-3484221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=lot-de-2x-hoto-tournevis-sans-fil-36-v-12-embouts-3484221",
     "image": "https://static-pepper.dealabs.com/threads/raw/68VCn/3484221_1/re/150x150/qt/55/3484221_1.jpg",
     "date": "12/12/2026 10:56"
+  },
+  {
+    "id": "PerceuseVisseusesa6990",
+    "title": "Perceuse Visseuse sans fil Bosch - Brushless, 18V-60 (2 batteries, système 18 volts, couple 60Nm)",
+    "price": "69,90€",
+    "old_price": "87.85€",
+    "pct": 20,
+    "merch": "Alternate",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-bosch-universaldrill-18v-60-brushless-18v-60-2-batteries-systeme-18-volts-couple-60nm-3485164?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=perceuse-visseuse-sans-fil-bosch-universaldrill-18v-60-brushless-18v-60-2-batteries-systeme-18-volts-couple-60nm-3485164",
+    "image": "https://static-pepper.dealabs.com/threads/raw/ltdlI/3485164_1/re/150x150/qt/55/3485164_1.jpg",
+    "date": "13/12/2026 17:21"
   }
 ]
