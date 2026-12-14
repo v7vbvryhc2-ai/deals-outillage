@@ -1,29 +1,5 @@
 [
   {
-    "id": "Chargeurdebatterie799",
-    "title": "Chargeur de batterie 20 V Parkside PLG 20 C1 — 2,4 A, Câble 2m, Fixation murale",
-    "price": "7,99€",
-    "old_price": "14.80€",
-    "pct": 46,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/chargeur-de-batterie-20-v-parkside-plg-20-c1-24-a-cable-2m-fixation-murale-3412837",
-    "image": "https://static-pepper.dealabs.com/threads/raw/n2RUw/3412837_1/re/150x150/qt/55/3412837_1.jpg",
-    "date": "15/09/2026 09:57"
-  },
-  {
-    "id": "Chargeurrapide20V999",
-    "title": "Chargeur rapide 20 V Parkside PLG 20 C3 — 4,5 A, Câble 1,5m, Support mural",
-    "price": "9,99€",
-    "old_price": "19.98€",
-    "pct": 50,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/chargeur-rapide-20-v-parkside-plg-20-c3-45-a-cable-15m-support-mural-3412832",
-    "image": "https://static-pepper.dealabs.com/threads/raw/Btljv/3412832_1/re/150x150/qt/55/3412832_1.jpg",
-    "date": "15/09/2026 09:57"
-  },
-  {
     "id": "CoffretdeDouilles4995",
     "title": "Coffret de Douilles Neo tools - 110 pièces, 1/4\" & 1/2\"",
     "price": "49,95€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-bosch-universaldrill-18v-60-brushless-18v-60-2-batteries-systeme-18-volts-couple-60nm-3485164?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=perceuse-visseuse-sans-fil-bosch-universaldrill-18v-60-brushless-18v-60-2-batteries-systeme-18-volts-couple-60nm-3485164",
     "image": "https://static-pepper.dealabs.com/threads/raw/ltdlI/3485164_1/re/150x150/qt/55/3485164_1.jpg",
     "date": "13/12/2026 17:21"
+  },
+  {
+    "id": "PerceuseàPercussio1599",
+    "title": "Perceuse à Percussion Filaire Parkside PSBM 750 B3 - 750W, 48000 cps/min, Mandrin Ø 13mm, Câble 3m, ",
+    "price": "15,99€",
+    "old_price": "23.87€",
+    "pct": 33,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/perceuse-a-percussion-filaire-750w-parkside-psbm-750-b3-48000-cpsmin-mandrin-o-13mm-cable-3m-177kg-butee-metal-via-coupon-3485375?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=perceuse-a-percussion-filaire-750w-parkside-psbm-750-b3-48000-cpsmin-mandrin-o-13mm-cable-3m-177kg-butee-metal-via-coupon-3485375",
+    "image": "https://static-pepper.dealabs.com/threads/raw/7cpD7/3485375_1/re/150x150/qt/55/3485375_1.jpg",
+    "date": "14/12/2026 07:38"
+  },
+  {
+    "id": "15deréductiondès",
+    "title": "15% de réduction dès 1 produit (20% dès 2, 25% dès 3, 30% dès 4 & 40% dès 5 achetés) valable sur les",
+    "price": "",
+    "old_price": "",
+    "pct": 40,
+    "merch": "Hubo",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/machines-sans-fille-bosch-jusqua-40-des-5-machines-1-batterie-25-ah-gratuite-par-machine-3485424?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=machines-sans-fille-bosch-jusqua-40-des-5-machines-1-batterie-25-ah-gratuite-par-machine-3485424",
+    "image": "https://static-pepper.dealabs.com/threads/raw/qI93N/3485424_1/re/150x150/qt/55/3485424_1.jpg",
+    "date": "14/12/2026 07:38"
   }
 ]
