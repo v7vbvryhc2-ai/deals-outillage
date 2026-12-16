@@ -1,29 +1,5 @@
 [
   {
-    "id": "BâcheenGeotextile40",
-    "title": "Bâche en Geotextile spéciale Gravier haute résistance MGS - 150grs 1,5m x 25m soit 37.50m2 (mon-gazo",
-    "price": "40€",
-    "old_price": "760.05€",
-    "pct": 94,
-    "merch": "",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/geotextile-en-promotion-exemple-150-gm2-40eur-pour-3750-m2-3413215",
-    "image": "https://static-pepper.dealabs.com/threads/raw/cIzsK/3413215_1/re/150x150/qt/55/3413215_1.jpg",
-    "date": "15/09/2026 18:51"
-  },
-  {
-    "id": "KitParksideX12V2999",
-    "title": "Kit Parkside X 12 V Team — 2 Batteries (2 Ah + 4 Ah) + Chargeur Rapide 2,4 A",
-    "price": "29,99€",
-    "old_price": "39.99€",
-    "pct": 25,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/kit-parkside-x-12-v-team-2-batteries-2-ah-4-ah-chargeur-rapide-24-a-3413479",
-    "image": "https://static-pepper.dealabs.com/threads/raw/oVMpQ/3413479_1/re/150x150/qt/55/3413479_1.jpg",
-    "date": "16/09/2026 07:33"
-  },
-  {
     "id": "SouffleurAspirateur7990",
     "title": "Souffleur Aspirateur Broyeur filaire Worx WG505E - 3000W, Turbine Métal 16/1, 335 Km/h, Sac 45L",
     "price": "79,90€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/tondeuse-43-cm-40v-xgt-makita-sans-batterie-ni-chargeur-lm004gz-3485834?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=tondeuse-43-cm-40v-xgt-makita-sans-batterie-ni-chargeur-lm004gz-3485834",
     "image": "https://static-pepper.dealabs.com/threads/raw/PQqCJ/3485834_1/re/150x150/qt/55/3485834_1.jpg",
     "date": "15/12/2026 04:52"
+  },
+  {
+    "id": "PerceusevisseuseBr3499",
+    "title": "Perceuse-visseuse Brushless Parkside Performance PBSPA 12 E4 12V - 2 batteries 2 Ah, chargeur rapide",
+    "price": "34,99€",
+    "old_price": "54.99€",
+    "pct": 36,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-brushless-parkside-performance-pbspa-12-e4-12v-2-batteries-2-ah-chargeur-rapide-sacoche-et-accessoires-3486194?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=perceuse-visseuse-brushless-parkside-performance-pbspa-12-e4-12v-2-batteries-2-ah-chargeur-rapide-sacoche-et-accessoires-3486194",
+    "image": "https://static-pepper.dealabs.com/threads/raw/zFK9m/3486194_1/re/150x150/qt/55/3486194_1.jpg",
+    "date": "16/12/2026 00:59"
+  },
+  {
+    "id": "KitdeRénovationTr5995",
+    "title": "Kit de Rénovation Trotec Flexpower - 20 V, 2x Batterie, 2x Chargeur",
+    "price": "59,95€",
+    "old_price": "85.64€",
+    "pct": 30,
+    "merch": "iBOOD",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/kit-de-renovation-trotec-flexpower-20-v-2x-batterie-2x-chargeur-3486282?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=kit-de-renovation-trotec-flexpower-20-v-2x-batterie-2x-chargeur-3486282",
+    "image": "https://static-pepper.dealabs.com/threads/raw/eevm4/3486282_1/re/150x150/qt/55/3486282_1.jpg",
+    "date": "16/12/2026 00:59"
   }
 ]
