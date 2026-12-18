@@ -1,29 +1,5 @@
 [
   {
-    "id": "CoupebordureParksi1999",
-    "title": "Coupe-bordure Parkside sans fil 20 V (via coupon)",
-    "price": "19,99€",
-    "old_price": "24.99€",
-    "pct": 20,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/coupe-bordure-parkside-sans-fil-20-v-3413734",
-    "image": "https://static-pepper.dealabs.com/threads/raw/4Z3Lq/3413734_1/re/150x150/qt/55/3413734_1.jpg",
-    "date": "16/09/2026 13:23"
-  },
-  {
-    "id": "PistoletdeSoudage1499",
-    "title": "Pistolet de Soudage Plastique à Chaud Parkside PKSP 50 B1 - 50W, 680°C, 200 Agrafes, avec Pince & Ma",
-    "price": "14,99€",
-    "old_price": "21.72€",
-    "pct": 31,
-    "merch": "Lidl",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/pistolet-de-soudage-plastique-a-chaud-parkside-pksp-50-b1-50w-680c-200-agrafes-pince-mallette-3414105",
-    "image": "https://static-pepper.dealabs.com/threads/raw/s8Bh7/3414105_1/re/150x150/qt/55/3414105_1.jpg",
-    "date": "17/09/2026 07:30"
-  },
-  {
     "id": "PerceuseVisseuse121499",
     "title": "Perceuse Visseuse 12V Parkside PBSA 12 F5 - Mandrin Amovible Métal 10mm, 28 Nm, 2 Vitesses, avec Mal",
     "price": "14,99€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/perceuse-visseuse-sans-fil-parkside-pbssa-20-li-b1-20-v-35-nm-batterie-2-ah-chargeur-et-coffret-3488510?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=perceuse-visseuse-sans-fil-parkside-pbssa-20-li-b1-20-v-35-nm-batterie-2-ah-chargeur-et-coffret-3488510",
     "image": "https://static-pepper.dealabs.com/threads/raw/CaYP1/3488510_1/re/150x150/qt/55/3488510_1.jpg",
     "date": "18/12/2026 07:58"
+  },
+  {
+    "id": "Setdeclésmâlesco399",
+    "title": "Set de clés mâles coudées Torx (TX) 11 pièces Parkside - TX9 à TX50, acier CR-V, poignée en T, suppo",
+    "price": "3,99€",
+    "old_price": "4.99€",
+    "pct": 20,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/set-de-cles-males-coudees-torx-tx-11-pieces-parkside-tx9-a-tx50-acier-cr-v-poignee-en-t-support-pliant-3488596?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=set-de-cles-males-coudees-torx-tx-11-pieces-parkside-tx9-a-tx50-acier-cr-v-poignee-en-t-support-pliant-3488596",
+    "image": "https://static-pepper.dealabs.com/threads/raw/c6Tv5/3488596_1/re/150x150/qt/55/3488596_1.jpg",
+    "date": "18/12/2026 14:54"
+  },
+  {
+    "id": "KitDémarragePARKSI3499",
+    "title": "Kit Démarrage PARKSIDE X 20V Team : Batterie 4Ah PAP 204 A1 Cell Balancing + Chargeur Rapide 4.5A PL",
+    "price": "34,99€",
+    "old_price": "49.98€",
+    "pct": 29,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/kit-demarrage-parkside-x-20v-team-batterie-4ah-pap-204-a1-cell-balancing-chargeur-rapide-45a-plg-20-c3-60-min-3488584?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=kit-demarrage-parkside-x-20v-team-batterie-4ah-pap-204-a1-cell-balancing-chargeur-rapide-45a-plg-20-c3-60-min-3488584",
+    "image": "https://static-pepper.dealabs.com/threads/raw/1aOdo/3488584_1/re/150x150/qt/55/3488584_1.jpg",
+    "date": "18/12/2026 14:54"
   }
 ]
