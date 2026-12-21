@@ -1,41 +1,5 @@
 [
   {
-    "id": "Jeude6TournevisM690",
-    "title": "Jeu de 6 Tournevis Magnusson - Acier Vanadium",
-    "price": "6,90€",
-    "old_price": "10.90€",
-    "pct": 36,
-    "merch": "Brico Dépôt",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/jeu-de-6-tournevis-magnusson-acier-vanadium-3416509",
-    "image": "https://static-pepper.dealabs.com/threads/raw/VadSD/3416509_1/re/150x150/qt/55/3416509_1.jpg",
-    "date": "21/09/2026 13:52"
-  },
-  {
-    "id": "Sweatzippéhautevi1199",
-    "title": "Sweat zippé haute visibilité Parkside Performance - Noir ou Jaune, zip YKK, toutes tailles, via coup",
-    "price": "11,99€",
-    "old_price": "16.89€",
-    "pct": 29,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/sweat-zippe-haute-visibilite-parkside-performance-noir-ou-jaune-zip-ykk-toutes-tailles-via-coupon-3416512",
-    "image": "https://static-pepper.dealabs.com/threads/raw/xwaT7/3416512_1/re/150x150/qt/55/3416512_1.jpg",
-    "date": "21/09/2026 13:52"
-  },
-  {
-    "id": "LaserlignesBoschP3358",
-    "title": "Laser lignes Bosch PRO GLL 3-80 C avec batterie, chargeur et accessoires, en L-BOXX",
-    "price": "335,80€",
-    "old_price": "485.94€",
-    "pct": 30,
-    "merch": "ManoMano",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/laser-lignes-bosch-pro-gll-3-80-c-avec-batterie-chargeur-et-accessoires-en-l-boxx-3417118",
-    "image": "https://static-pepper.dealabs.com/threads/raw/auyFI/3417118_1/re/150x150/qt/55/3417118_1.jpg",
-    "date": "22/09/2026 04:32"
-  },
-  {
     "id": "Taillehaiesurperc5499",
     "title": "Taille-haie sur perche électrique Parkside PEHSL 800 A1 - 800W, 1700 c/min, avec accessoires dont lu",
     "price": "54,99€",
@@ -3598,5 +3562,41 @@
     "link": "https://www.dealabs.com/bons-plans/coffret-visseuse-a-choc-350nm-perceuse-visseuse-65nm-2-batteries-chargeur-3489457?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=coffret-visseuse-a-choc-350nm-perceuse-visseuse-65nm-2-batteries-chargeur-3489457",
     "image": "https://static-pepper.dealabs.com/threads/raw/p4gtf/3489457_1/re/150x150/qt/55/3489457_1.jpg",
     "date": "19/12/2026 15:46"
+  },
+  {
+    "id": "Meuleusedanglefil1499",
+    "title": "Meuleuse d'angle filaire Parkside PWS 115 C3 - 750W, 12000 tr/min, Ø 115mm, Câble 3m, M14, Spindle-L",
+    "price": "14,99€",
+    "old_price": "22.71€",
+    "pct": 34,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/meuleuse-dangle-filaire-parkside-pws-115-c3-750w-12000-trmin-o-115mm-cable-3m-m14-spindle-lock-3490390?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=meuleuse-dangle-filaire-parkside-pws-115-c3-750w-12000-trmin-o-115mm-cable-3m-m14-spindle-lock-3490390",
+    "image": "https://static-pepper.dealabs.com/threads/raw/uwDP8/3490390_1/re/150x150/qt/55/3490390_1.jpg",
+    "date": "21/12/2026 14:51"
+  },
+  {
+    "id": "SetdeTournevisPar499",
+    "title": "Set de Tournevis Parkside 10 Pièces (Fente/PH/PZ/Torx/H) ou 6 Pièces Longs 325mm - Chrome-Vanadium, ",
+    "price": "4,99€",
+    "old_price": "8.91€",
+    "pct": 44,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/set-de-tournevis-parkside-10-pieces-fentephpztorxh-ou-6-pieces-longs-325mm-chrome-vanadium-magnetiques-3490386?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=set-de-tournevis-parkside-10-pieces-fentephpztorxh-ou-6-pieces-longs-325mm-chrome-vanadium-magnetiques-3490386",
+    "image": "https://static-pepper.dealabs.com/threads/raw/k4yGh/3490386_1/re/150x150/qt/55/3490386_1.jpg",
+    "date": "21/12/2026 14:51"
+  },
+  {
+    "id": "AspirateurdAtelier5499",
+    "title": "Aspirateur d'Atelier Copeaux Parkside Pasa 1200 B2 - 1200W, Cuve Métal 54L, 215 m³/h, 22 kPa, Adapta",
+    "price": "54,99€",
+    "old_price": "74.31€",
+    "pct": 26,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/aspirateur-datelier-copeaux-parkside-pasa-1200-b2-1200w-cuve-metal-54l-215-m3h-22-kpa-adaptateurs-3490387?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=aspirateur-datelier-copeaux-parkside-pasa-1200-b2-1200w-cuve-metal-54l-215-m3h-22-kpa-adaptateurs-3490387",
+    "image": "https://static-pepper.dealabs.com/threads/raw/TmFJG/3490387_1/re/150x150/qt/55/3490387_1.jpg",
+    "date": "21/12/2026 14:51"
   }
 ]
