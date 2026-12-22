@@ -1,17 +1,5 @@
 [
   {
-    "id": "rotopino_batterie12v50ahd_6500",
-    "title": "Batterie 12V 5.0Ah DeWalt DCB126",
-    "price": "65.00€",
-    "old_price": "83.99€",
-    "pct": 22,
-    "merch": "Rotopino",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/batterie-12v-5-0ah-dewalt-dcb126,122963",
-    "image": "https://www.rotopino.fr/photo/product/dewalt-dcb126-2-122963-f-sk7-w280-h280.png",
-    "date": "22/09/2026 14:37"
-  },
-  {
     "id": "rotopino_coffretdesystmem_9900",
     "title": "Coffret de système Makpac avec tiroirs Makita P-84333",
     "price": "99.00€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/ponceuse-excentrique-sans-fil-ryobi-rros18-125mm-18v-3490706?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=ponceuse-excentrique-sans-fil-ryobi-rros18-125mm-18v-3490706",
     "image": "https://static-pepper.dealabs.com/threads/raw/paRK5/3490706_1/re/150x150/qt/55/3490706_1.jpg",
     "date": "21/12/2026 22:28"
+  },
+  {
+    "id": "Boulonneuseàchocs1049",
+    "title": "Boulonneuse à chocs Ryobi ONE+ RIW18-0 18V (sans batterie)",
+    "price": "104,93€",
+    "old_price": "149.99€",
+    "pct": 30,
+    "merch": "Castorama",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/boulonneuse-a-chocs-ryobi-one-riw18-0-18v-sans-batterie-3491234?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=boulonneuse-a-chocs-ryobi-one-riw18-0-18v-sans-batterie-3491234",
+    "image": "https://static-pepper.dealabs.com/threads/raw/rPXx8/3491234_1/re/150x150/qt/55/3491234_1.jpg",
+    "date": "22/12/2026 11:16"
   }
 ]
