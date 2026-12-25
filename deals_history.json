@@ -1,29 +1,5 @@
 [
   {
-    "id": "TournevisKSTools250",
-    "title": "Tournevis KS Tools - pour Vis à Fente de Mécanique de Précision 2mm",
-    "price": "2,50€",
-    "old_price": "5.81€",
-    "pct": 57,
-    "merch": "Amazon",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/tournevis-ks-tools-pour-vis-a-fente-de-mecanique-de-precision-2-mm-3417925",
-    "image": "https://static-pepper.dealabs.com/threads/raw/7eYQs/3417925_1/re/150x150/qt/55/3417925_1.jpg",
-    "date": "23/09/2026 11:19"
-  },
-  {
-    "id": "rotopino_clousplats31x90m_2900",
-    "title": "Clous plats 3,1x90 mm 4050 pièces Makita F-31317",
-    "price": "29.00€",
-    "old_price": "39.00€",
-    "pct": 25,
-    "merch": "Rotopino",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/clous-plats-3-1x90-mm-4050-pieces-makita,44300",
-    "image": "https://www.rotopino.fr/photo/product/makita-f-31317-2-44300-f-sk7-w280-h280.png",
-    "date": "23/09/2026 16:41"
-  },
-  {
     "id": "rotopino_cisaillemakitajs10_24500",
     "title": "Cisaille Makita JS1000",
     "price": "245.00€",
@@ -3598,5 +3574,29 @@
     "link": "https://www.dealabs.com/bons-plans/separateur-prealable-dewalt-dxvcs002-3491934?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=separateur-prealable-dewalt-dxvcs002-3491934",
     "image": "https://static-pepper.dealabs.com/threads/raw/uMA7X/3491934_1/re/150x150/qt/55/3491934_1.jpg",
     "date": "23/12/2026 15:39"
+  },
+  {
+    "id": "SélectiondOutilsR6169",
+    "title": "Sélection d'Outils Ryobi One+ 18V en promotion - Ex : Visseuse à Choc sans fil Ryobi RID18 - 240 Nm,",
+    "price": "61,69€",
+    "old_price": "118.93€",
+    "pct": 48,
+    "merch": "Castorama",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/selection-doutils-ryobi-one-18v-en-destockage-ex-visseuse-a-choc-sans-fil-ryobi-rid18-240-nm-3492867?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=selection-doutils-ryobi-one-18v-en-destockage-ex-visseuse-a-choc-sans-fil-ryobi-rid18-240-nm-3492867",
+    "image": "https://static-pepper.dealabs.com/threads/raw/QFtMW/3492867_1/re/150x150/qt/55/3492867_1.jpg",
+    "date": "25/12/2026 17:35"
+  },
+  {
+    "id": "Casquedeprotection2495",
+    "title": "Casque de protection antibruit Dewalt FM Radio",
+    "price": "24,95€",
+    "old_price": "35.64€",
+    "pct": 30,
+    "merch": "iBOOD",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/casque-de-protection-dewalt-fm-radio-3492877?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=casque-de-protection-dewalt-fm-radio-3492877",
+    "image": "https://static-pepper.dealabs.com/threads/raw/ykjFk/3492877_1/re/150x150/qt/55/3492877_1.jpg",
+    "date": "25/12/2026 17:35"
   }
 ]
