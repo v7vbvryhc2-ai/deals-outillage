@@ -1,17 +1,5 @@
 [
   {
-    "id": "rotopino_cisaillemakitajs10_24500",
-    "title": "Cisaille Makita JS1000",
-    "price": "245.00€",
-    "old_price": "312.49€",
-    "pct": 21,
-    "merch": "Rotopino",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/cisaille-makita-js1000,18442",
-    "image": "https://www.rotopino.fr/photo/product/makita-js1000-2-18442-f-sk7-w280-h280.png",
-    "date": "23/09/2026 16:41"
-  },
-  {
     "id": "rotopino/hikoki_marteaurotatifpe_51900",
     "title": "Marteau rotatif à percussion SDS-Plus Hikoki DH36DPE WEZ 2x2,5Ah HIT-SYSTEM HSC4 + HSC2",
     "price": "519.00€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/casque-de-protection-dewalt-fm-radio-3492877?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=casque-de-protection-dewalt-fm-radio-3492877",
     "image": "https://static-pepper.dealabs.com/threads/raw/ykjFk/3492877_1/re/150x150/qt/55/3492877_1.jpg",
     "date": "25/12/2026 17:35"
+  },
+  {
+    "id": "Robottondeuseconne2999",
+    "title": "Robot tondeuse connecté Worx Landroid Plus M700 (WR167E) - 700 m²",
+    "price": "299,99€",
+    "old_price": "384.99€",
+    "pct": 22,
+    "merch": "JoyBuy",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/robot-tondeuse-connecte-worx-landroid-plus-m700-wr167e-700-m2-3493574?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=robot-tondeuse-connecte-worx-landroid-plus-m700-wr167e-700-m2-3493574",
+    "image": "https://static-pepper.dealabs.com/threads/raw/O3Uti/3493574_1/re/150x150/qt/55/3493574_1.jpg",
+    "date": "27/12/2026 06:58"
   }
 ]
