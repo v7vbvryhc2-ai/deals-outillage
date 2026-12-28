@@ -1,17 +1,5 @@
 [
   {
-    "id": "rotopino/hikoki_marteaurotatifpe_51900",
-    "title": "Marteau rotatif à percussion SDS-Plus Hikoki DH36DPE WEZ 2x2,5Ah HIT-SYSTEM HSC4 + HSC2",
-    "price": "519.00€",
-    "old_price": "605.00€",
-    "pct": 14,
-    "merch": "Rotopino/Hikoki",
-    "category": "Outillage",
-    "link": "https://www.rotopino.fr/marteau-perforateur-sds-plus-hikoki-dh36dpewez,126026",
-    "image": "https://www.rotopino.fr/photo/product/hikoki-dh36dpe-wez-2x2-5ah-hit-system-hsc4-hsc2-2-126026-f-sk7-w280-h280.png",
-    "date": "23/09/2026 16:41"
-  },
-  {
     "id": "PackMachinemultib2999",
     "title": "Pack Machine multi-boissons automatique TAS113EC2 Bosch + 2 packs de dosettes Tassimo (via retrait d",
     "price": "29,99€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/robot-tondeuse-connecte-worx-landroid-plus-m700-wr167e-700-m2-3493574?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=robot-tondeuse-connecte-worx-landroid-plus-m700-wr167e-700-m2-3493574",
     "image": "https://static-pepper.dealabs.com/threads/raw/O3Uti/3493574_1/re/150x150/qt/55/3493574_1.jpg",
     "date": "27/12/2026 06:58"
+  },
+  {
+    "id": "LampeLEDàpincesa1199",
+    "title": "Lampe LED à pince sans fil Parkside PLKLA 20-Li A1 20 V - 2000 lm, USB-C, sans batterie",
+    "price": "11,99€",
+    "old_price": "17.90€",
+    "pct": 33,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/lampe-led-a-pince-sans-fil-20-v-parkside-plkla-20-li-a1-2000-lm-usb-c-sans-batterie-3494036?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=lampe-led-a-pince-sans-fil-20-v-parkside-plkla-20-li-a1-2000-lm-usb-c-sans-batterie-3494036",
+    "image": "https://static-pepper.dealabs.com/threads/raw/ttvOp/3494036_1/re/150x150/qt/55/3494036_1.jpg",
+    "date": "28/12/2026 05:52"
   }
 ]
