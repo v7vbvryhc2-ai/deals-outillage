@@ -1,17 +1,5 @@
 [
   {
-    "id": "StarterKitBatterie2249",
-    "title": "Starter Kit Batterie 20V 2Ah + Chargeur 2,4A Parkside Édition Limitée PAP 202 A1 / PLG 20 C1 (Via Co",
-    "price": "22,49€",
-    "old_price": "29.99€",
-    "pct": 25,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/starter-kit-batterie-20v-2ah-chargeur-24a-parkside-edition-limitee-pap-202-a1-plg-20-c1-3419453",
-    "image": "https://static-pepper.dealabs.com/threads/raw/ZGCVa/3419453_1/re/150x150/qt/55/3419453_1.jpg",
-    "date": "25/09/2026 13:34"
-  },
-  {
     "id": "PiscineHorsSolAci1134",
     "title": "Piscine Hors-Sol Acier Ovale O'bya Ceruse Blanche Sans Filtration - 7,30 x 3,75 x 1,20M - Perpignan ",
     "price": "1 134€",
@@ -3598,5 +3586,17 @@
     "link": "https://www.dealabs.com/bons-plans/colonne-de-douche-thermostatique-roca-victoria-t-round-a5a2t18c00-3496226?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=colonne-de-douche-thermostatique-roca-victoria-t-round-a5a2t18c00-3496226",
     "image": "https://static-pepper.dealabs.com/threads/raw/7qUKn/3496226_1/re/150x150/qt/55/3496226_1.jpg",
     "date": "31/12/2026 09:11"
+  },
+  {
+    "id": "Sélectiondarticles1999",
+    "title": "Sélection d'articles en soldes dès le 6 janvier - Ex : Visseuse à chocs Parkside Performance 12 V, 3",
+    "price": "19,99€",
+    "old_price": "79.99€",
+    "pct": 75,
+    "merch": "Lidl",
+    "category": "Outillage",
+    "link": "https://www.dealabs.com/bons-plans/selection-darticles-en-soldes-des-le-6-janvier-ex-visseuse-a-chocs-parkside-performance-12-v-350-nm-3496184?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=selection-darticles-en-soldes-des-le-6-janvier-ex-visseuse-a-chocs-parkside-performance-12-v-350-nm-3496184",
+    "image": "https://static-pepper.dealabs.com/threads/raw/QE49P/3496184_1/re/150x150/qt/55/3496184_1.jpg",
+    "date": "31/12/2026 17:46"
   }
 ]
