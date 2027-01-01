@@ -1,53 +1,5 @@
 [
   {
-    "id": "PiscineHorsSolAci1134",
-    "title": "Piscine Hors-Sol Acier Ovale O'bya Ceruse Blanche Sans Filtration - 7,30 x 3,75 x 1,20M - Perpignan ",
-    "price": "1 134€",
-    "old_price": "2268.00€",
-    "pct": 50,
-    "merch": "Cash Piscines",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/piscine-hors-sol-acier-ovale-obya-ceruse-blanche-sans-filtration-730-x-375-x-120m-3419429",
-    "image": "https://static-pepper.dealabs.com/threads/raw/ubGog/3419429_1/re/150x150/qt/55/3419429_1.jpg",
-    "date": "25/09/2026 13:34"
-  },
-  {
-    "id": "SetdetaillesCoupe2995",
-    "title": "Set de tailles Coupe-Branches, Taille-Haies & Sécateur Fiskars",
-    "price": "29,95€",
-    "old_price": "42.79€",
-    "pct": 30,
-    "merch": "iBOOD",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/vente-flash-coupe-branches-taille-haies-secateur-fiskars-3419350",
-    "image": "https://static-pepper.dealabs.com/threads/raw/byOOL/3419350_1/re/150x150/qt/55/3419350_1.jpg",
-    "date": "25/09/2026 13:34"
-  },
-  {
-    "id": "MultimètreàpinceP1199",
-    "title": "Multimètre à pince PZM 2 B4 ou à broche PSM 2 B4 Parkside - 600V AC/DC, Piles incl",
-    "price": "11,99€",
-    "old_price": "14.99€",
-    "pct": 20,
-    "merch": "Lidl",
-    "category": "Jardinage",
-    "link": "https://www.dealabs.com/bons-plans/multimetre-a-pince-pzm-2-b4-ou-a-broche-psm-2-b4-parkside-600v-acdc-piles-incl-3419329",
-    "image": "https://static-pepper.dealabs.com/threads/raw/fnbUg/3419329_1/re/150x150/qt/55/3419329_1.jpg",
-    "date": "25/09/2026 13:34"
-  },
-  {
-    "id": "Tournevissansfil42990",
-    "title": "Tournevis sans fil 4V Worx WX240 - Câble USB Type-C inclus",
-    "price": "29,90€",
-    "old_price": "49.83€",
-    "pct": 40,
-    "merch": "Leroy Merlin",
-    "category": "Outillage",
-    "link": "https://www.dealabs.com/bons-plans/tournevis-sans-fil-4v-worx-wx240-cable-usb-type-c-inclus-3420234",
-    "image": "https://static-pepper.dealabs.com/threads/raw/4eivX/3420234_1/re/150x150/qt/55/3420234_1.jpg",
-    "date": "26/09/2026 20:57"
-  },
-  {
     "id": "LampetorcheBoschU2394",
     "title": "Lampe torche Bosch UniversalLamp 18V (sans batterie)",
     "price": "23,94€",
@@ -3598,5 +3550,53 @@
     "link": "https://www.dealabs.com/bons-plans/selection-darticles-en-soldes-des-le-6-janvier-ex-visseuse-a-chocs-parkside-performance-12-v-350-nm-3496184?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-outillage&amp;utm_content=selection-darticles-en-soldes-des-le-6-janvier-ex-visseuse-a-chocs-parkside-performance-12-v-350-nm-3496184",
     "image": "https://static-pepper.dealabs.com/threads/raw/QE49P/3496184_1/re/150x150/qt/55/3496184_1.jpg",
     "date": "31/12/2026 17:46"
+  },
+  {
+    "id": "MallettedoutilsPa2299",
+    "title": "Mallette d’outils Parkside - 80 pièces",
+    "price": "22,99€",
+    "old_price": "28.74€",
+    "pct": 20,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/parkside-mallette-doutils-80-pieces-3497131?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=parkside-mallette-doutils-80-pieces-3497131",
+    "image": "https://static-pepper.dealabs.com/threads/raw/OolFz/3497131_1/re/150x150/qt/55/3497131_1.jpg",
+    "date": "01/01/2027 15:42"
+  },
+  {
+    "id": "ColonnedeDoucheCh2849",
+    "title": "Colonne de Douche Chromée sans robinetterie Foxter (Via 9,5€ sur la Carte de Fidélité)",
+    "price": "28,49€",
+    "old_price": "37.99€",
+    "pct": 25,
+    "merch": "E.Leclerc",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/colonne-de-douche-chromee-sans-robinetterie-foxter-3496990?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=colonne-de-douche-chromee-sans-robinetterie-foxter-3496990",
+    "image": "https://static-pepper.dealabs.com/threads/raw/s9ajK/3496990_1/re/150x150/qt/55/3496990_1.jpg",
+    "date": "01/01/2027 15:42"
+  },
+  {
+    "id": "SetdeTournevisPar399",
+    "title": "Set de Tournevis Parkside PH/PZ/Plat - avec VDE & testeur, Modèle au choix 6 ou 8 Pièces",
+    "price": "3,99€",
+    "old_price": "4.99€",
+    "pct": 20,
+    "merch": "Lidl",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/set-de-tournevis-parkside-8-pieces-phpzplat-ou-6-pieces-avec-vde-testeur-acier-cr-v-pointes-magnetiques-poignee-2c-3496971?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=set-de-tournevis-parkside-8-pieces-phpzplat-ou-6-pieces-avec-vde-testeur-acier-cr-v-pointes-magnetiques-poignee-2c-3496971",
+    "image": "https://static-pepper.dealabs.com/threads/raw/hpOSt/3496971_1/re/150x150/qt/55/3496971_1.jpg",
+    "date": "01/01/2027 15:42"
+  },
+  {
+    "id": "InterrupteurKärcher950",
+    "title": "Interrupteur Kärcher - pour Nettoyeur Haute Pression (Vendeur Tiers)",
+    "price": "9,50€",
+    "old_price": "19.00€",
+    "pct": 50,
+    "merch": "Amazon",
+    "category": "Jardinage",
+    "link": "https://www.dealabs.com/bons-plans/interrupteur-karcher-pour-nettoyeur-haute-pression-piece-dorigine-3496934?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=group-jardin-bricolage&amp;utm_content=interrupteur-karcher-pour-nettoyeur-haute-pression-piece-dorigine-3496934",
+    "image": "https://static-pepper.dealabs.com/threads/raw/nZudx/3496934_1/re/150x150/qt/55/3496934_1.jpg",
+    "date": "01/01/2027 15:42"
   }
 ]
